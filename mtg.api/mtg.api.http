@@ -1,0 +1,6 @@
+@mtg.api_HostAddress = http://localhost:5208
+
+GET {{mtg.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
